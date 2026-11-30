@@ -137,6 +137,10 @@ answer as text.
 
 Full setup notes: <https://aichat.theassettrack.com/mcp>
 
+## Beyond questions
+
+The server answers a person who is asking. When a question turns into a job that runs every night — mileage into the ERP, a work order when a service is due — it needs an integration instead. [wialon-sdk](https://github.com/assettrackhq/wialon-sdk) is the typed TypeScript client for building one, and Asset Track [builds Wialon integrations](https://theassettrack.com/wialon-integration/) to ERP, TMS, CMMS and BI on a fixed quote. The [Wialon MCP guide](https://theassettrack.com/wialon-api/mcp/) covers this server on theassettrack.com.
+
 ## License
 
 The skill and the configs here are MIT — see [LICENSE](LICENSE). The server
